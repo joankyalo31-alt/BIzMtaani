@@ -1,0 +1,56 @@
+body {
+  min-height: 100vh;
+  color: white;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -10px;
+  z-index: -1;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url("images/lamborghinijoan.jpg") center / cover;
+  filter: blur(4px);
+}
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin: 15px 0 0;
+}
+
+.hero h2 {
+  color: #ffd54a;
+  margin: 5px 0;
+}
+
+.hero p {
+  max-width: 500px;
+  font-size: 1.2rem;
+}
+
+.button:hover {
+  transform: scale(1.1);
+}
+.hero img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 5px solid white;
+  outline: 5px solid #ffd54a;
+  outline-offset: 4px;
+  box-shadow: 0 0 40px rgba(255, 213, 74, 0.7);
+  transition: transform 0.3s;
+}
+
+.hero img:hover {
+  transform: scale(1.08);
+}
